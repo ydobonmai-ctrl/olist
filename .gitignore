@@ -6,3 +6,6 @@ logs_*.txt
 fix_mysql_datadir.ps1
 tableau/olist_delivery_orders.csv
 tableau/대시보드_만들기_안내.md
+
+# S3 업로드용 원천 CSV 사본 (원본 데이터는 저장소에 올리지 않음)
+aws/upload/
